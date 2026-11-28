@@ -1,0 +1,124 @@
+{
+  "training_date": "2026-11-24T04:24:27.396447+00:00",
+  "dataset": "Diabetes 130-US Hospitals (1999\u20132008)",
+  "train_samples": 27553,
+  "test_samples": 6889,
+  "active_model": "Random Forest Classifier",
+  "models": {
+    "Random Forest Classifier": {
+      "name": "Random Forest Classifier",
+      "version": "v1.2.0-rf",
+      "algorithm": "Random Forest (Ensemble)",
+      "accuracy": 0.7252,
+      "precision": 0.1749,
+      "recall": 0.3796,
+      "f1_score": 0.2395,
+      "roc_auc": 0.626,
+      "confusion_matrix": [
+        [
+          4698,
+          1406
+        ],
+        [
+          487,
+          298
+        ]
+      ],
+      "artifact": "random_forest_model.joblib",
+      "hyperparameters": {
+        "n_estimators": 120,
+        "max_depth": 10,
+        "class_weight": "balanced"
+      }
+    },
+    "XGBoost Classifier": {
+      "name": "XGBoost Classifier",
+      "version": "v1.2.0-xgb",
+      "algorithm": "Extreme Gradient Boosting",
+      "accuracy": 0.6473,
+      "precision": 0.1603,
+      "recall": 0.4943,
+      "f1_score": 0.242,
+      "roc_auc": 0.6218,
+      "confusion_matrix": [
+        [
+          4071,
+          2033
+        ],
+        [
+          397,
+          388
+        ]
+      ],
+      "artifact": "xgboost_model.joblib",
+      "hyperparameters": {
+        "n_estimators": 120,
+        "max_depth": 5,
+        "learning_rate": 0.08,
+        "scale_pos_weight": 7.77
+      }
+    }
+  },
+  "shap_feature_importance": [
+    {
+      "feature": "number_inpatient",
+      "importance": 0.3061000108718872
+    },
+    {
+      "feature": "time_in_hospital",
+      "importance": 0.10930000245571136
+    },
+    {
+      "feature": "age_[50-60)",
+      "importance": 0.08820000290870667
+    },
+    {
+      "feature": "number_diagnoses",
+      "importance": 0.07100000232458115
+    },
+    {
+      "feature": "num_medications",
+      "importance": 0.06610000133514404
+    },
+    {
+      "feature": "num_lab_procedures",
+      "importance": 0.05220000073313713
+    },
+    {
+      "feature": "diabetesMed_No",
+      "importance": 0.04639999940991402
+    },
+    {
+      "feature": "primary_diag_group_Respiratory",
+      "importance": 0.040699999779462814
+    },
+    {
+      "feature": "metformin_No",
+      "importance": 0.03970000147819519
+    },
+    {
+      "feature": "number_outpatient",
+      "importance": 0.03799999877810478
+    },
+    {
+      "feature": "num_procedures",
+      "importance": 0.03629999980330467
+    },
+    {
+      "feature": "number_emergency",
+      "importance": 0.03229999914765358
+    },
+    {
+      "feature": "primary_diag_group_Digestive",
+      "importance": 0.029600000008940697
+    },
+    {
+      "feature": "insulin_No",
+      "importance": 0.029500000178813934
+    },
+    {
+      "feature": "A1Cresult_Norm",
+      "importance": 0.02810000069439411
+    }
+  ]
+}

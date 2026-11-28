@@ -1,0 +1,248 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 17px;
+    letter-spacing: -0.008em;
+    line-height: 1.6;
+  }
+
+  body {
+    @apply antialiased selection:bg-emerald-500/20 selection:text-emerald-800 dark:selection:bg-emerald-500/30 dark:selection:text-emerald-200;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  html.dark body {
+    background-color: #070C1A;
+    color: #F8FAFC;
+  }
+}
+
+/* Scaled Typography for Modern, High-Legibility Website Appearance */
+.text-\[9px\] {
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+}
+
+.text-\[10px\] {
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+
+.text-\[11px\] {
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+}
+
+.text-xs {
+  font-size: 14.5px !important;
+  line-height: 1.5 !important;
+}
+
+.text-sm {
+  font-size: 16px !important;
+  line-height: 1.55 !important;
+}
+
+.text-base {
+  font-size: 17.5px !important;
+  line-height: 1.6 !important;
+}
+
+.text-lg {
+  font-size: 20px !important;
+  line-height: 1.5 !important;
+}
+
+.text-xl {
+  font-size: 23px !important;
+  line-height: 1.4 !important;
+}
+
+.text-2xl {
+  font-size: 28px !important;
+  line-height: 1.3 !important;
+}
+
+.text-3xl {
+  font-size: 34px !important;
+  line-height: 1.25 !important;
+}
+
+.text-4xl {
+  font-size: 42px !important;
+  line-height: 1.2 !important;
+}
+
+/* Ensure inputs, select boxes, buttons and tables have comfortable, crisp legible sizing */
+input, select, textarea, button {
+  font-size: 14.5px !important;
+}
+
+table {
+  font-size: 14.5px !important;
+}
+
+/* Light Mode Overrides for Clinical Hospital White & Green Theme */
+html:not(.dark) {
+  --app-bg: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --surface-muted: #F1F5F9;
+  --border-light: #E2E8F0;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --brand-green: #059669;
+}
+
+html:not(.dark) body {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+}
+
+/* Background remapping for light mode */
+html:not(.dark) .bg-\[\#070C1A\],
+html:not(.dark) .bg-navy-950,
+html:not(.dark) .bg-navy-950\/80,
+html:not(.dark) .bg-navy-950\/70,
+html:not(.dark) .bg-navy-950\/60,
+html:not(.dark) .bg-navy-950\/40 {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .bg-navy-900,
+html:not(.dark) .bg-navy-900\/90,
+html:not(.dark) .bg-navy-900\/80,
+html:not(.dark) .bg-navy-900\/60,
+html:not(.dark) .bg-navy-900\/50,
+html:not(.dark) .bg-navy-900\/40,
+html:not(.dark) .bg-navy-900\/30 {
+  background-color: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+
+html:not(.dark) .bg-navy-850,
+html:not(.dark) .bg-navy-800,
+html:not(.dark) .bg-navy-800\/60,
+html:not(.dark) .bg-navy-800\/50,
+html:not(.dark) .bg-navy-800\/40,
+html:not(.dark) .bg-navy-750 {
+  background-color: #F1F5F9 !important;
+  border-color: #E2E8F0 !important;
+}
+
+html:not(.dark) .hover\:bg-navy-800:hover,
+html:not(.dark) .hover\:bg-navy-700:hover,
+html:not(.dark) .hover\:bg-navy-750:hover {
+  background-color: #E2E8F0 !important;
+}
+
+/* Borders and dividers */
+html:not(.dark) .border-white\/5,
+html:not(.dark) .border-white\/10,
+html:not(.dark) .border-white\/15,
+html:not(.dark) .border-white\/20 {
+  border-color: #E2E8F0 !important;
+}
+
+html:not(.dark) .divide-white\/5 > :not([hidden]) ~ :not([hidden]),
+html:not(.dark) .divide-white\/10 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #E2E8F0 !important;
+}
+
+/* Text coloring in light mode */
+html:not(.dark) .text-white {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .text-slate-100,
+html:not(.dark) .text-slate-200,
+html:not(.dark) .text-slate-300 {
+  color: #1E293B !important;
+}
+
+html:not(.dark) .text-slate-400,
+html:not(.dark) .text-slate-500 {
+  color: #64748B !important;
+}
+
+html:not(.dark) .hover\:text-white:hover {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .hover\:bg-white\/5:hover,
+html:not(.dark) .hover\:bg-white\/\[0\.02\]:hover {
+  background-color: #F8FAFC !important;
+}
+
+/* Hospital Green Brand Primary */
+html:not(.dark) .bg-teal-600 {
+  background-color: #059669 !important;
+  color: #FFFFFF !important;
+}
+html:not(.dark) .hover\:bg-teal-500:hover {
+  background-color: #047857 !important;
+}
+html:not(.dark) .text-teal-400,
+html:not(.dark) .text-teal-300 {
+  color: #059669 !important;
+}
+html:not(.dark) .bg-teal-500\/10,
+html:not(.dark) .bg-teal-500\/15,
+html:not(.dark) .bg-teal-500\/20 {
+  background-color: #ECFDF5 !important;
+}
+html:not(.dark) .border-teal-500\/20,
+html:not(.dark) .border-teal-500\/30,
+html:not(.dark) .border-teal-500\/40 {
+  border-color: #A7F3D0 !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #1E293B;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #10B981;
+}
+
+/* Clean Cards & Panels */
+.glass-panel {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+}
+html.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+}
+html.dark .glass-card {
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.8) 0%, rgba(15, 23, 42, 0.6) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
