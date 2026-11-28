@@ -1,6 +1,8 @@
 # HealthForecast AI: Hospital Readmission Prediction & Patient Risk Intelligence System
 ### Infosys Internship Project – All Four Milestones Complete
 
+LIVE DEPLOYED LINK: https://Saumya12913.github.io/healthforecast-ai/
+
 [![Stack](https://img.shields.io/badge/Stack-React%20%7C%20Node.js%20%7C%20Express%20%7C%20MongoDB-teal.svg)](https://github.com)
 [![Status](https://img.shields.io/badge/Milestones-1%20to%204%20Complete-emerald.svg)](https://github.com)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
